@@ -1,4 +1,5 @@
 1; mouse; 89.9
-2; teclado; 99.7
+2; Fonte 500; 150.0
 3; monitor; 989.99
 4; cabo HDMI; 78.9
+6; Mousepad; 58.9
