@@ -1,0 +1,4 @@
+1; mouse; 89.9
+2; teclado; 99.7
+3; monitor; 989.99
+4; cabo HDMI; 78.9
